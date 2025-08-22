@@ -1,19 +1,28 @@
-# Login Automation — Selenium (JUnit 5)
+# Selenium Login Automation
 
-> **Sitio de práctica:** https://www.saucedemo.com/  
-> **Escenarios:** login válido/ inválido usando Page Object Model (POM).  
-> **Ejecución headless** por defecto.
+## 📖 Descripción
+Automatización de pruebas de **login válido e inválido** en el sitio [SauceDemo](https://www.saucedemo.com/).  
+Implementado con **Java, JUnit 5, Selenium** y el patrón **Page Object Model (POM)** para mantener un código limpio y escalable.
 
-## Requisitos
+---
+
+## 📂 Contenido
+- **LoginPage.java** → Page Object Model (interacciones con la UI).
+- **LoginTest.java** → pruebas automatizadas de login (válido e inválido).
+- **pom.xml** → dependencias Maven y configuración de ejecución.
+
+---
+
+## 🛠️ Herramientas
 - Java 17+
-- Maven 3.9+
+- Maven
+- JUnit 5
+- Selenium
+- WebDriverManager
 
-## Ejecutar
+---
+
+## 🚀 Cómo ejecutar
 ```bash
-mvn -q -DskipTests=false test
-# Reportes surefire: target/surefire-reports
-```
-
-## Estructura
-- `src/test/java/qa/login/pages/LoginPage.java`
-- `src/test/java/qa/login/LoginTest.java`
+# Ejecutar pruebas
+mvn clean test
